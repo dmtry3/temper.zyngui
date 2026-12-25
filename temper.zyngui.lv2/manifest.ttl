@@ -1,0 +1,10 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<https://github.com/creativeintent/temper> ui:ui <http://zynthian.org/plugins/zyngui/user/temper#temper> .
+
+<http://zynthian.org/plugins/zyngui/user/temper#temper>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_temper.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_temper.html> .
